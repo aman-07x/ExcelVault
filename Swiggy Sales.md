@@ -23,3 +23,5 @@ Built an interactive Excel dashboard analysing food orders across India from 1,9
   - Party and celebration items (₹4,000–5,500 average) can raise revenue per order.
   - Under-served states, especially in the North-East, offer room for growth.
   - A small group of chains dominates order volume, so smaller restaurants need deals or unique dishes to compete.
+  - <img width="1920" height="1020" alt="Swiggy Sales SS" src="https://github.com/user-attachments/assets/cffea236-a135-4ba1-b260-069a4cef61e0" />
+
